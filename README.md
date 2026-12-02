@@ -26,6 +26,10 @@ Do **NOT** use this project against systems without explicit authorization.
 
 The author is **not responsible** for any misuse or damage caused by this software.
 
+# How to Use
+
+Please watch this video: [Compromise a server with wp2shell and Alien](https://www.youtube.com/watch?v=fkMWJ5ZWBqc)
+
 # Architecture
 
 <p align="center">
